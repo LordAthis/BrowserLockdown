@@ -6,7 +6,7 @@ Cél: egy helyen tartani a népszerű böngészők (Brave, később Chrome, Edge
 
 ------------------------------
 
-### Jelenlegi állapot (1. lépés): **Brave** támogatás összevonva a korábbi külön repókból, egyenlőre kicsit ömlesztve!!!
+### Jelenlegi állapot (1. lépés): Minden böngésző beállítása, hangolása: **Brave** és a többi összevonva a korábbi külön repókból, egyenlőre kicsit ömlesztve!!!
 
 ------------------------------
 
