@@ -4,9 +4,8 @@
 
 Cél: egy helyen tartani a népszerű böngészők (Brave, később Chrome, Edge, Firefox stb.) debloat és hardening beállításait, Windows és Linux alatt egyaránt.
 
---------------------------------
---------------------------------
-Jelenlegi állapot (1. lépés): **Brave** támogatás összevonva a korábbi külön repókból, egyenlőre kicsit ömlesztve!!!
+
+### Jelenlegi állapot (1. lépés): **Brave** támogatás összevonva a korábbi külön repókból, egyenlőre kicsit ömlesztve!!!
 
 ------------------------------
 
