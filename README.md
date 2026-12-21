@@ -111,6 +111,7 @@ A régi különálló Brave-repók ezután nyugodtan törölhetők / archive-olh
 - [ ] Firefox `policies.json`
 - [ ] Opcionális: egységes telepítő script (Windows + Linux)
 - [ ] RTS modulba kötés
+- [ ] AutoplayDisable_onBrowser
 
 ---
 
